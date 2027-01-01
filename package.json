@@ -46,9 +46,9 @@
     "test:package": "node scripts/package-smoke.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.2",
-    "@types/node": "24.19.2",
-    "typescript": "7.0.2"
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "24.19.5",
+    "typescript": "7.1.2"
   },
   "homepage": "https://github.com/0then0/AgentKcal#readme",
   "bugs": {
